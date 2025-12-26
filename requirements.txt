@@ -1,5 +1,0 @@
-kafka-python==2.0.2 
-pyhive==0.7.0 
-pandas==2.1.4 
-matplotlib==3.8.2 
-seaborn==0.13.0 
